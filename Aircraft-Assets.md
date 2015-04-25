@@ -4,7 +4,7 @@
 
 **Fighters**  
 [F-16 Fighting Falcon](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/F16C-Fighting-Falcon)  
-[F/A-22 Raptor](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/FA22-Raptor)
+[F/A-22 Raptor](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/FA22-Raptor)  
 [F-35A Joint Strike Fighter](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/F35A-Joint-Strike-Fighter)  
 
 **Transports/Support**   
@@ -21,7 +21,7 @@
 
 **Recon/Early Warning**  
 [E-3 AWACS](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/E3-AWACS)  
-RQ-4A Global Hawk
+[RQ-4A Global Hawk](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/RQ4A-Global-Hawk)
 
 **Close Air Support**  
 [AC-130 U Gunship](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/AC-130U-Gunship)  
