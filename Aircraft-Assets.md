@@ -1,6 +1,8 @@
 Bombers
- B-1 Bomber
- B-2 Spirit
+
+B-1 Bomber
+
+B-2 Spirit
 
 Fighters
  F-16C Fighting Falcon
