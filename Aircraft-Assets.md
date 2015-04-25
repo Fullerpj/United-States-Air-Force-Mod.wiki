@@ -1,5 +1,5 @@
 **Bombers**  
-B-1 Bomber  
+[B-1 Bomber](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/B-1-Bomber)
 B-2 Spirit
 
 **Fighters**  
