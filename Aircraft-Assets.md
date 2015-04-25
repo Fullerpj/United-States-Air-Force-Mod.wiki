@@ -1,6 +1,6 @@
 **Bombers**  
 [B-1 Bomber](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/B-1-Bomber)
-B-2 Spirit
+[B-2 Spirt](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/B-2-Spirit)
 
 **Fighters**  
 F-16C Fighting Falcon  
@@ -24,6 +24,6 @@ E-3 AWACS NEW!!!
 MQ-9 Reaper
 
 **Close Air Support**  
-AC-130U Gunship  
-A-10C Warthog  
+[AC-130 U Gunship](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/AC-130U-Gunship)
+[A-10C Warthog](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/A-10C-Warthog)  
 RQ-4A Global Hawk
