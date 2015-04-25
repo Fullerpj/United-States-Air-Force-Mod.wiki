@@ -1,29 +1,29 @@
-Bombers  
+**Bombers**  
 B-1 Bomber  
 B-2 Spirit
 
-Fighters
- F-16C Fighting Falcon
- F/A-22 Raptor
- F-35A Joint Strike FIghter
+**Fighters**  
+F-16C Fighting Falcon  
+F/A-22 Raptor  
+F-35A Joint Strike FIghter
 
-Transports/Support
- C-5 Galaxy
- C-17 Globemaster III
- CV-22 Osprey
- C-130J Super Hercules
- KC-135 StratoTanker
- MC-130J Commando II
+Transports/Support  
+C-5 Galaxy   
+C-17 Globemaster III  
+CV-22 Osprey  
+C-130J Super Hercules  
+KC-135 StratoTanker  
+MC-130J Commando II
 
-Rotary
- HH-60G PaveHawk
- HH-60 Rescue Hawk
+**Rotary**  
+HH-60G PaveHawk  
+HH-60 Rescue Hawk
 
-Recon/Early Warning
- E-3 AWACS NEW!!!
- MQ-9 Reaper
+**Recon/Early Warning**  
+E-3 AWACS NEW!!!  
+MQ-9 Reaper
 
-Close Air Support
- AC-130U Gunship
- A-10C Warthog
- RQ-4A Global Hawk
+**Close Air Support**  
+AC-130U Gunship  
+A-10C Warthog  
+RQ-4A Global Hawk
