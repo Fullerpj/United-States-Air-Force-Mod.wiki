@@ -1,7 +1,5 @@
-Bombers
-
-B-1 Bomber
-
+Bombers  
+B-1 Bomber  
 B-2 Spirit
 
 Fighters
