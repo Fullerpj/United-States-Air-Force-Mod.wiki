@@ -1,1 +1,1 @@
-* Todo
+![A-10C](https://i.imgur.com/NaZHPl8.jpg)
