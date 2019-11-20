@@ -1,5 +1,5 @@
 * [**Home**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki)
-* [**General**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki)
+* [**General**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/General)
   * [Aircraft](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Aircraft)
   * [Systems](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Systems)
 * [**Addon Author Reference**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Addon-Author-Reference)
