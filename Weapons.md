@@ -21,6 +21,7 @@ This article lists all weapons currently available in the USAF mod. This list do
   * GBU-39/B Small Diameter Bomb (SDB)
   * GBU-43/B Massive Ordnance Air Blast (MOAB) 
   * GBU-53/B StormBreaker
+  * GBU-57A/B Massive Ordnance Penetrator (MOP)
   * B61 Nuclear Bomb
 * **Unguided Bomb Units**
   * MK-77 Air-Dropped Incendiary
