@@ -1,6 +1,7 @@
 * [**Home**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki)
 * [**General**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/General)
   * [Aircraft](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Aircraft)
+  * [Weapons](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Weapons)
   * [Systems](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Systems)
 * [**Addon Author Reference**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Addon-Author-Reference)
 * [**Mission Maker Reference**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Mission-Maker-Reference)
