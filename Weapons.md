@@ -1,3 +1,5 @@
+This lists all weapons available in the USAF mod. This list does not indicate which weapons will or will not be added in the future.
+
 * **Air-to-Ground Missiles**
   * AGM-65 Maverick
   * AGM-114 Hellfire
