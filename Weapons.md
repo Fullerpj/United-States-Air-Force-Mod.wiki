@@ -1,4 +1,4 @@
-This article lists all weapons available in the USAF mod. This list does not indicate which weapons will or will not be added in the future.
+This article lists all weapons currently available in the USAF mod. This list does not indicate which weapons will or will not be added in the future.
 
 * **Air-to-Ground Missiles**
   * AGM-65 Maverick
@@ -8,6 +8,9 @@ This article lists all weapons available in the USAF mod. This list does not ind
 * **Air-to-Air Missiles**
   * AIM-9 Sidewinder
   * AIM-120 Advanced Medium-Range Air-to-Air Missile (AMRAAM)
+* **Rocket Pods**
+  * Hydra 70mm M151
+  * APKWS M151
 * **Guided Bomb Units**
   * GBU-12 Paveway II
   * GBU-24 Paveway III
@@ -17,6 +20,7 @@ This article lists all weapons available in the USAF mod. This list does not ind
   * GBU-38 Joint Direct Attack Munition (JDAM)
   * GBU-39/B Small Diameter Bomb (SDB)
   * GBU-53/B StormBreaker
+  * B61 Nuclear Bomb
 * **Cluster Bomb Units**
   * CBU-87 Combined Effects Munition (CEM)
   * CBU-89 GATOR
