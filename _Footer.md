@@ -1,1 +1,2 @@
-**Arma 3 USAF Mod** by **Sgt Fuller**
+USAF Mod for Arma 3 - Available on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1900726770)  
+Discussion on the [BI Forums](https://steamcommunity.com/linkfilter/?url=https://forums.bohemia.net/forums/topic/226147-united-states-air-force-mod-2019/) or [Discord](https://discord.gg/mVwyJRE)
