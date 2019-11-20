@@ -19,6 +19,7 @@ This article lists all weapons currently available in the USAF mod. This list do
   * GBU-32 Joint Direct Attack Munition (JDAM)
   * GBU-38 Joint Direct Attack Munition (JDAM)
   * GBU-39/B Small Diameter Bomb (SDB)
+  * GBU-43/B Massive Ordnance Air Blast (MOAB) 
   * GBU-53/B StormBreaker
   * B61 Nuclear Bomb
 * **Unguided Bomb Units**
