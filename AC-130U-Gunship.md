@@ -1,1 +1,0 @@
-AC-130U Gunship
