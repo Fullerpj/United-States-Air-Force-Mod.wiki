@@ -1,0 +1,28 @@
+* **Air-to-Ground Missiles**
+  * AGM-65 Maverick
+  * AGM-114 Hellfire
+  * AGM-154 Joint Standoff Weapon (JSOW)
+  * AGM-158 JASSM (Joint Air-to-Surface Standoff Missile)
+* **Air-to-Air Missiles**
+  * AIM-9 Sidewinder
+  * AIM-120 Advanced Medium-Range Air-to-Air Missile (AMRAAM)
+* **Guided Bomb Units**
+  * GBU-12 Paveway II
+  * GBU-24 Paveway III
+  * GBU-28 Bunker Buster
+  * GBU-31 Joint Direct Attack Munition (JDAM)
+  * GBU-32 Joint Direct Attack Munition (JDAM)
+  * GBU-38 Joint Direct Attack Munition (JDAM)
+  * GBU-39/B Small Diameter Bomb (SDB)
+  * GBU-53/B StormBreaker
+* **Cluster Bomb Units**
+  * CBU-87 Combined Effects Munition (CEM)
+  * CBU-89 GATOR
+  * CBU-97 Sensor Fuzed Weapon (SFW)
+  * CBU-103 CEM Wind Corrected Munition Dispenser (WCMD)
+  * CBU-105 SFW Wind Corrected Munition Dispenser (WCMD)
+* **Utility**
+  * AN/AAQ-28(V) LITENING
+  * AN/AAQ-33 Sniper ATP
+  * AN/ALQ-131 ECM
+  * AN/ALQ-184 ECM
