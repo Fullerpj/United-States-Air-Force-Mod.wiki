@@ -21,6 +21,11 @@ This article lists all weapons currently available in the USAF mod. This list do
   * GBU-39/B Small Diameter Bomb (SDB)
   * GBU-53/B StormBreaker
   * B61 Nuclear Bomb
+* **Unguided Bomb Units**
+  * MK-77 Air-Dropped Incendiary
+  * MK-82 General-Purpose Bomb (GPB)
+  * MK-82SE Snake Eye High Drag Bomb (GPB)
+  * MK-84 General-Purpose Bomb (GPB)
 * **Cluster Bomb Units**
   * CBU-87 Combined Effects Munition (CEM)
   * CBU-89 GATOR
