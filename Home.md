@@ -2,3 +2,9 @@
 This is the central source of documentation for the mod. You can select an article on the right side of the page.
 
 This wiki is in an early state, so please be patient as we continue to add to and improve it. 
+
+## Mod Links
+* [Steam Workshop Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=1900726770)
+* [BI Forum Thread](https://steamcommunity.com/linkfilter/?url=https://forums.bohemia.net/forums/topic/226147-united-states-air-force-mod-2019/)
+* [Discord](https://discord.gg/mVwyJRE)
+* [Youtube Tutorial Series](https://www.youtube.com/playlist?list=PLqBGCFCzZrSkMl6UxUZ9nr8KeG4lnNQ5c)
