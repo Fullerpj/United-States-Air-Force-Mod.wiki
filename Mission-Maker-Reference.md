@@ -1,1 +1,1 @@
-* Service Menu Difficulty Presets
+* [Service Menu Difficulty Presets](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Service-Menu-Difficulty-Presets)
