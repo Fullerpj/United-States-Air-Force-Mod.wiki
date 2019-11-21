@@ -4,4 +4,8 @@
   * [Weapons](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Weapons)
   * [Systems](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Systems)
 * [**Addon Author Reference**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Addon-Author-Reference)
+  * [AAR: Tanker](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/aar-tanker-setup)
+  * [AAR: Receiver](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/aar-receiver-setup)
+  * [Service Menu](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Addon-Service-Menu-Setup)
+  * [Afterburner](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Addon-Afterburner-Setup)
 * [**Mission Maker Reference**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Mission-Maker-Reference)
