@@ -1,4 +1,4 @@
-Below is a template for customizing the USAF service menu options for your aircraft. 
+Below is a template for enabling and customizing the USAF service menu options for your aircraft. 
 
 ```cpp
 class cfgVehicles
