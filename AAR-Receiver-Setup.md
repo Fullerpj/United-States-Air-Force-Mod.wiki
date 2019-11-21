@@ -1,15 +1,15 @@
 ## Table of contents
-1. [**Introduction**](#introduction)
-   1. [Flying Boom](#flying-boom)
-   2. [Probe-and-drogue](#probe-and-drogue)
-2. [**Requirements for receiving fuel**](#requirements-for-receiving-fuel)
-   1. [External tank code](#external-tank-code)
-   2. [Config examples](#config-examples)
-      1. [BIS A-164 Wipeout (bare minimum)](#a-164-wipeout-or-aircraft-without-animation-bare-minimum-for-air-refuel-to-work-and-also-demonstrates-usaf_refuelpoint-as-array)
-      2. [Firewill F-14 (external tanks as animation)](#firewill-f-14-external-tanks-as-animation)
-      3. [Firewill F-16 (2 Separate fuel tanks with different fuel amounts)](#firewill-f-16-2-separate-fuel-tanks-with-different-fuel-amounts)
-      4. [John Spartan and Saul's old F/A-18 Mod](#john-spartan-and-sauls-old-fa-18-mod)
-      5. [USAF F-35A (3 Separate fuel tanks with same amounts)](#usaf-f-35a-3-separate-fuel-tanks-with-same-amount)
+* [**Introduction**](#introduction)
+   * [Flying Boom](#flying-boom)
+   * [Probe-and-drogue](#probe-and-drogue)
+* [**Requirements for receiving fuel**](#requirements-for-receiving-fuel)
+   * [External tank code](#external-tank-code)
+   * [Config examples](#config-examples)
+      * [BIS A-164 Wipeout (bare minimum)](#a-164-wipeout-or-aircraft-without-animation-bare-minimum-for-air-refuel-to-work-and-also-demonstrates-usaf_refuelpoint-as-array)
+      * [Firewill F-14 (external tanks as animation)](#firewill-f-14-external-tanks-as-animation)
+      * [Firewill F-16 (2 Separate fuel tanks with different fuel amounts)](#firewill-f-16-2-separate-fuel-tanks-with-different-fuel-amounts)
+      * [John Spartan and Saul's old F/A-18 Mod](#john-spartan-and-sauls-old-fa-18-mod)
+      * [USAF F-35A (3 Separate fuel tanks with same amounts)](#usaf-f-35a-3-separate-fuel-tanks-with-same-amount)
 
 ____
 ## Introduction
