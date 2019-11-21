@@ -64,8 +64,8 @@ class USAF_Tanker
 {
     HoseAnims[] = {"HoseL", "HoseR"}; //default empty
     HosePos[] = {"refuel_drogue_2_pos", "refuel_drogue_3_pos"}; //can be memory or position
-    HoseAnimsFree[] = {1, 1}; //when the anim is extending (being used)
-    HoseAnimsUsed[] = {0, 0}; //when the anim is retracted (not being used)
+    HoseAnimsFree[] = {1, 1}; //when the anim is in it's free state (retracted)
+    HoseAnimsUsed[] = {0, 0}; //when the anim is in it's used state (extended)
     HoseAnimsSource[] = {1, 1}; //to use anim source set to 1 or else set to 0, default 1 if not present
     ProbeAnims[] = {"Boom"};
     ProbePos[] = {"refuel_drogue_1_pos"};
