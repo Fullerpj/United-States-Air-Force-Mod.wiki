@@ -23,7 +23,7 @@ The flying boom is a rigid, telescoping tube with movable flight control surface
 The probe-and-drogue refueling method employs a flexible hose that trails from the tanker aircraft. The drogue (or para-drogue), sometimes called a basket, is a fitting resembling a shuttlecock, attached at its narrow end (like the "cork" nose of a shuttlecock) with a valve to a flexible hose. The drogue stabilizes the hose in flight and provides a funnel to aid insertion of the receiver aircraft probe into the hose. The hose connects to a Hose Drum Unit (HDU). When not in use, the hose/drogue is reeled completely into the HDU. The receiver has a probe, which is a rigid, protruding or pivoted retractable arm placed on the aircraft's nose or fuselage to make the connection. Most modern versions of the probe are usually designed to be retractable, and are retracted when not in use, particularly on high speed aircraft
 
 
-In this system, **probe** refers to the Flying boom and **hose** refers to probe-and-drogue.
+In the USAF refueling functions, **probe** refers to the Flying boom and **hose** refers to probe-and-drogue.
 ____
 ## Requirements for receiving fuel
 The bare minimum for your plane to be accepted with usaf tankers is to have __*USAF_RefuelType*__ and __*USAF_RefuelPoint*__ the rest is extra
