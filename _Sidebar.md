@@ -9,3 +9,4 @@
   * [Service Menu](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Addon-Service-Menu-Setup)
   * [Afterburner](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Addon-Afterburner-Setup)
 * [**Mission Maker Reference**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Mission-Maker-Reference)
+  * [Service Menu Presets](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Service-Menu-Difficulty-Presets)
