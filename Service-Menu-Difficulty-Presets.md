@@ -1,4 +1,4 @@
-Mission makers can force difficulty settings by placing values into cba_settings.sqf in the mission root. Pick a preset and copy those values in.
+Mission makers can force difficulty settings by placing values into cba_settings.sqf in the mission root. Pick a preset and copy those values in, or customize to the needs of your group.
 
 ### Easy
 ```sqf
