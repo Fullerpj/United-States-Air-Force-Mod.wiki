@@ -1,5 +1,5 @@
 ### Welcome to the wiki for the Arma 3 USAF Mod! ###
-This is the central source of documentation for the mod. You can select an article on the right side of the page. (Bottom for mobile)
+This is the central source of documentation for the mod. You can navigate by using the index on the right/bottom of the page.
 
 **This wiki is in a very early state, so please be patient as we continue to add to and improve it.** 
 
