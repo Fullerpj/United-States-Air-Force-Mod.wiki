@@ -1,3 +1,5 @@
+**Up to date as of version 1.0.4.1.**
+
 ### AARGM-ER
 Weapon: `USAF_AARGMER_Launcher`  
 Magazines: `USAF_1Rnd_AARGMER, USAF_MISSILE_1Rnd_AARGMER, USAF_PylonRack_2Rnd_AARGMER`  
