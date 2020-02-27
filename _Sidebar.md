@@ -1,8 +1,7 @@
 ### Index
-* **Home**
-* **General**
-  * [Aircraft](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Aircraft)
-  * [Weapons](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Weapons)
+* **[Home](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/)**
+* **[Aircraft](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Aircraft)**
+* **[Weapons](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Weapons)**
 * **Systems**
   * [Service Menu](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Service-Menu)
   * [Air-to-Air Refueling](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Air-to-Air-Refueling)
