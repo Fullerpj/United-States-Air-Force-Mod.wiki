@@ -1,1 +1,4 @@
-* Todo
+![A-10C](https://i.imgur.com/MoZBuLN.jpg)
+
+From [Wikipedia](https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III):  
+The McDonnell Douglas/Boeing C-17 Globemaster III is a large military transport aircraft. It was developed for the United States Air Force (USAF) from the 1980s to the early 1990s by McDonnell Douglas. The C-17 carries forward the name of two previous piston-engined military cargo aircraft, the Douglas C-74 Globemaster and the Douglas C-124 Globemaster II. The C-17 commonly performs tactical and strategic airlift missions, transporting troops and cargo throughout the world; additional roles include medical evacuation and airdrop duties. It was designed to replace the Lockheed C-141 Starlifter, and also fulfill some of the duties of the Lockheed C-5 Galaxy, freeing the C-5 fleet for outsize cargo. 
