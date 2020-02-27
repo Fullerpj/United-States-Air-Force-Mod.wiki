@@ -1,7 +1,8 @@
-### Welcome to the wiki for the Arma 3 USAF Mod! ###
-This is the central source of documentation for the mod. You can navigate by using the index on the right/bottom of the page.
+### Welcome to the wiki for the Arma 3 USAF Mod!
 
 **This wiki is in a very early state, so please be patient as we continue to add to and improve it.** 
+
+This is the central source of documentation for the mod. You can navigate by using the [index](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Home#Index) on the right/bottom of the page.
 
 ### Mod Links
 * [Steam Workshop Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=1900726770)
