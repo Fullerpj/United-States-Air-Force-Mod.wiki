@@ -1,16 +1,16 @@
-* [**Home**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki)
-* [**General**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/General)
+* **Home**
+* **General**
   * [Aircraft](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Aircraft)
   * [Weapons](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Weapons)
-* [**Systems**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Systems)
+* **Systems**
   * [Service Menu](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Service-Menu)
   * [Air-to-Air Refueling](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Air-to-Air-Refueling)
   * [GPS Guidance](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/GPS-Guidance)
-* [**Addon Author Reference**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Addon-Author-Reference)
+* **Mission Makers**
+  * [Service Menu Presets](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Service-Menu-Difficulty-Presets)
+  * [Weapon Classnames](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Weapon-Classnames)
+* **Addon Authors**
   * [AAR: Tanker](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/aar-tanker-setup)
   * [AAR: Receiver](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/aar-receiver-setup)
   * [Service Menu](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Addon-Service-Menu-Setup)
   * [Afterburner](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Addon-Afterburner-Setup)
-* [**Mission Maker Reference**](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Mission-Maker-Reference)
-  * [Service Menu Presets](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Service-Menu-Difficulty-Presets)
-  * [Weapon Classnames](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Weapon-Classnames)
