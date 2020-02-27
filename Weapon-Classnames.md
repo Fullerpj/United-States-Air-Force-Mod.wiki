@@ -1,5 +1,9 @@
 **Up to date as of version 1.0.4.1.**
 
+This script-generated list represents all weapons currently available in the USAF mod missilebox.
+
+Since not all weapons can be mounted on all aircraft, some weapons may not be accessible until a future aircraft release.
+
 ### AARGM-ER
 Weapon: `USAF_AARGMER_Launcher`  
 Magazines: `USAF_1Rnd_AARGMER, USAF_MISSILE_1Rnd_AARGMER, USAF_PylonRack_2Rnd_AARGMER`  
