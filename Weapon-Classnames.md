@@ -1,0 +1,4 @@
+### AARGM-ER
+Weapons: `USAF_AARGMER_Launcher`  
+Magazines: `USAF_1Rnd_AARGMER, USAF_MISSILE_1Rnd_AARGMER, USAF_PylonRack_2Rnd_AARGMER`  
+Ammo: `USAF_AARGMER_AG`
