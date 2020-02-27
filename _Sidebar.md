@@ -1,4 +1,3 @@
-### Index
 * **[Home](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/)**
 * **[Aircraft](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Aircraft)**
 * **[Weapons](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Weapons)**
