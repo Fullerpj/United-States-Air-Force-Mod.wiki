@@ -1,4 +1,4 @@
-This article lists all weapons currently available in the USAF mod. Not all weapons can be mounted on all aircraft, so some weapons may not be accessible until a future aircraft release. This list does not indicate which weapons will or will not be added in the future.
+This article lists all weapons currently available in the USAF missilebox. Not all weapons can be mounted on all aircraft, so some weapons may not be accessible until a future aircraft release. This list does not indicate which weapons will or will not be added in the future.
 
 * **Air-to-Ground Missiles**
   * AGM-65 Maverick
