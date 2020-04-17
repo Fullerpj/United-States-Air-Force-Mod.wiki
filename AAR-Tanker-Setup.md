@@ -3,7 +3,6 @@
 2.  [**Memory Points**](#2-memory-points)
 3.  [**USAF_Tanker class**](#3-usaf_tanker-class)
 4.  [**UserActions Entry**](#4-useractions-entry)
-5.  [**Tanker Module Patch**](#5-tanker-module-patch)
 ____
 This article explains setting up your tanker aircraft to use the USAF Air-to-Air refueling functions. If you are instead authoring a non-tanker aircraft to receive fuel from USAF tankers, you want to read [AAR: Receiver Aircraft Setup](/reference-addon-creator/AAR:-Receiver-Aircraft-Setup).
 
