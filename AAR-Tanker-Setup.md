@@ -130,5 +130,5 @@ class CfgVehicles
 };
 ```
 
-
-PDL control is not yet documented since only one aircraft uses it, but if you happen to be making a KC-10 with working PDL, please contact a developer for the info.
+### PDL Control
+Finally, PDL control is not yet documented since only one aircraft uses it, but if you happen to be making a KC-10 with working PDL, please contact a developer for the info.
