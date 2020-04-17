@@ -3,6 +3,7 @@
 2.  [**Memory Points**](#2-memory-points)
 3.  [**USAF_Tanker class**](#3-usaf_tanker-class)
 4.  [**UserActions Entry**](#4-useractions-entry)
+5.  [**Tanker Module Patch**](#5-tanker-module-patch)
 ____
 This article explains setting up your tanker aircraft to use the USAF Air-to-Air refueling functions. If you are instead authoring a non-tanker aircraft to receive fuel from USAF tankers, you want to read [AAR: Receiver Aircraft Setup](/reference-addon-creator/AAR:-Receiver-Aircraft-Setup).
 
@@ -95,5 +96,39 @@ class UserActions
     };
 };
 ```
+
+___
+## 5. Tanker Module Patch
+If you would like your tanker to be listed as an option in our tanker module, you can add a patch for it in CfgVehicles:
+```
+class CfgVehicles
+{
+    class Logic;
+    class Module_F: Logic
+    {
+        class AttributesBase
+        {
+            class Combo;
+        };
+    };
+    class USAF_ModuleAAR: Module_F
+    {
+        class Attributes : AttributesBase
+        {
+            class Type: Combo
+            {
+                class Values
+                {
+                    class YourTanker {
+                        name = "Your Tanker Name";
+                        value = "Your_Tanker_Class";
+                    };
+                };
+            };
+        };
+    };
+};
+```
+
 
 PDL control is not yet documented since only one aircraft uses it, but if you happen to be making a KC-10 with working PDL, please contact a developer for the info.
