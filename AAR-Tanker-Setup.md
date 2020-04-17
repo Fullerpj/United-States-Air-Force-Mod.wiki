@@ -99,7 +99,7 @@ class UserActions
 
 ___
 ## 5. Tanker Module Patch
-If you would like your tanker to be listed as an option in our tanker module, you can add a patch for it in CfgVehicles:
+If you would like your tanker to be listed as an option in our tanker module, you can add a patch for it in CfgVehicles. Note that this step creates a dependency on the USAF Main pack.
 ```
 class CfgVehicles
 {
