@@ -70,16 +70,7 @@ Again this is just the bare minimum. See the BI Wiki on further use of CfgPatche
 ## CfgVehicles
 The CfgVehicles entry is long but actually quite simple. 
 
-### 1. Vehicle Class
-The first thing you will change is the classname and parent class of the aircraft you are adding the livery to. Most of the time the parent is just Plane, but check the livery reference here: TODO
-```c++
-    class Plane;
-    class USAF_F35A: Plane
-    {
-```
-
-### 2. Livery Class
-Then you will specify the attributes of the livery.
+### Class
 * **class MyLivery** - Change MyLivery to a unique name for this livery without spaces. Must be unique among all liveries for this aircraft.
 * **author** - Your name. Will appear when selecting the livery.
 * **displayName** - This liveries name as it will appear in the list.
@@ -92,5 +83,7 @@ Then you will specify the attributes of the livery.
                 displayName = "Your Livery Name";
 ```
 
-### 3. textures[]
-This is where the rubber meets the road. In Arma, vehicles have "slots" for textures set in the model.cfg. textures[] is simply a list of what texture is placed in each slot when this livery is loaded. Convention dictates the first slot is the "camo" or main body texture. Some vehicles spread this across multiple textures
+### textures[]
+This is where the rubber meets the road. In Arma, vehicles have "slots" for textures set in the model.cfg. textures[] is simply a list of what texture is placed in each slot when this livery is loaded. Convention dictates the first slot is the "camo" or main body texture. Some vehicles spread this across multiple textures.
+
+(Not yet finished)
