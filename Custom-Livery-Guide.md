@@ -5,7 +5,7 @@ Before starting, you will want to install the Arma 3 Tools so that you can conve
 
 https://store.steampowered.com/app/233800/Arma_3_Tools/
 
-You shouldn’t need to set up a P drive or anything fancy if you’re only doing texture work. You’ll only use two programs in the Arma 3 Tools, TexView 2 and Addon Builder.
+You shouldn’t need to set up a P drive or anything fancy if you’re only doing texture work. You’ll only use two small utilities in the Arma 3 Tools, TexView 2 and Addon Builder.
 
 ## 2. Editing the template
 Open the template in your editor of choice. You will see layers with different colors. Let’s look at the F-35A template as an example.
