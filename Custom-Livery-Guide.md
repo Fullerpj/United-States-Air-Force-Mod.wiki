@@ -7,8 +7,13 @@ https://store.steampowered.com/app/233800/Arma_3_Tools/
 
 You shouldn’t need to set up a P drive or anything fancy if you’re only doing texture work. You’ll only use two small utilities in the Arma 3 Tools, TexView 2 and Addon Builder.
 
+Run Addon Builder and hit Options. In the field "List of files to copy directly", delete everything and copy and paste this in:
+```
+*.p3d;*.pac;*.paa;*.rtm;*.sqf;*.sqs;*.bikb;*.fsm;*.wss;*.ogg;*.wav;*.fxy;*.csv;*.html;*.lip;*.txt;*.wrp;*.bisurf;*.xml;*.rvmat;*.hpp;*.jpg;*.h
+```
+
 ## 2. Editing the template
-Open the template in your editor of choice. You will see layers with different colors. Let’s look at the F-35A template as an example.
+Open the template in your editor of choice. If you're in Photoshop, you will see layers with different colors. Let’s look at the F-35A template as an example.
 
 ![Layers](https://i.imgur.com/JfgW43B.png)
 
