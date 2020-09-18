@@ -1,11 +1,11 @@
-This is an exhaustive guide on creating custom liveries using the USAF templates. This guide and template will take you through the entire process of creating a livery and building a basic patch mod to get it into the game, which you can upload to the steam workshop. It looks long but once setup, you can export and test liveries very quickly.
+This is an exhaustive guide on creating custom liveries using the USAF templates. This guide and template will take you through the entire process of creating a livery and customizing the patch template to get it into the game, which you can then upload to the steam workshop. It looks long but once setup, you can export and test liveries very quickly.
 
 ## 1. Setup Arma 3 Tools
 Before starting, you will want to install the Arma 3 Tools so that you can convert textures into PAA format and build the PBO. It can either be found in your steam library in the Tools section or on the steam workshop:
 
 https://store.steampowered.com/app/233800/Arma_3_Tools/
 
-You shouldn’t need to set up a P drive or anything fancy if you’re only doing texture work. You’ll only use two programs in the Arma 3 Tools.
+You shouldn’t need to set up a P drive or anything fancy if you’re only doing texture work. You’ll only use two programs in the Arma 3 Tools, TexView 2 and Addon Builder.
 
 ## 2. Editing the template
 Open the template in your editor of choice. You will see layers with different colors. Let’s look at the F-35A template as an example.
@@ -51,7 +51,7 @@ If you have multiple liveries, rinse and repeat, changing myLivery to a unique n
 
 ## 4. Customizing the Config
 ### Copy the Template
-* Go back to the root folder of the templates and find the Template PBO folder. This contains the config template you will customize.
+* Go back to the root folder of the templates and find the template PBO folder for this aircraft. This contains the config template you will customize.
 * Create a copy of this folder and name it something unique and without spaces, such as YourName_F35A_Blue. This will be your PBO name and be used in the texture paths later.
 * Copy your texture file(s) into this folder.
 * Open config.cpp in a text editor like notepad or notepad++. (examples are from atom)
@@ -59,19 +59,38 @@ If you have multiple liveries, rinse and repeat, changing myLivery to a unique n
 ### CfgPatches
 Customize the CfgPatches class. At the bare minimum, you must change the highlighted values.
 
-![CfgPatches](https://i.imgur.com/zL1K79I.png)
+![CfgPatches](https://i.imgur.com/4fLVaoc.png)
 
 * **Class** - This must be unique across all Arma mods that a player may use. A good starting point is [MyTag]_[ThisAircraft]_Liveries, which in my case would be Raynor_F35A_Liveries.
 * **Name** - Pretty display name that will appear in the ingame addons menu, most people won’t see this.
 * **Author** - Your name, most people won’t see this.
-* **requiredAddons[]** - Super important. Must contain the CfgPatches classnames of all the aircraft which you are creating liveries for.
-
-If I were also including liveries for the A-10, I would do this:
-```c++
-requiredAddons[] = { "USAF_F35A_C","USAF_A10_C" };
-```
-You can find a list of CfgPatches for all of our aircraft here: TODO
 
 Again this is just the bare minimum. See the BI Wiki on further use of CfgPatches: https://community.bistudio.com/wiki/CfgPatches
 
 ## CfgVehicles
+The CfgVehicles entry is long but actually quite simple. 
+
+### 1. Vehicle Class
+The first thing you will change is the classname and parent class of the aircraft you are adding the livery to. Most of the time the parent is just Plane, but check the livery reference here: TODO
+```c++
+    class Plane;
+    class USAF_F35A: Plane
+    {
+```
+
+### 2. Livery Class
+Then you will specify the attributes of the livery.
+* **class MyLivery** - Change MyLivery to a unique name for this livery without spaces. Must be unique among all liveries for this aircraft.
+* **author** - Your name. Will appear when selecting the livery.
+* **displayName** - This liveries name as it will appear in the list.
+```c++
+        class TextureSources
+        {
+            class MyLivery
+            {
+                author = "Your Name";
+                displayName = "Your Livery Name";
+```
+
+### 3. textures[]
+This is where the rubber meets the road. In Arma, vehicles have "slots" for textures set in the model.cfg. textures[] is simply a list of what texture is placed in each slot when this livery is loaded. Convention dictates the first slot is the "camo" or main body texture. Some vehicles spread this across multiple textures
