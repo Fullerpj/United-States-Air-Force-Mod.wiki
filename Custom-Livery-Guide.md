@@ -205,6 +205,7 @@ Start with these settings:
 
 ![Settings](https://i.imgur.com/43XcIai.png)
 
+### Send it!
 Hit `Pack`.
 
 If the build was successful, you should see it pop up in the launcher:
