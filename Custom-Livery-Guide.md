@@ -90,7 +90,7 @@ Inside of Texview 2/Texture Viewer, open your .tga file. You can either use File
 ### Save as PAA
 Hit File > Save As or Ctrl+Shift+S.
 
-Edit the filename, **replacing .tga with .paa.**, and save.
+Edit the filename, **replacing .tga with .paa**, and save.
 
 ![TexView_AvpInKwwmo](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/TexView_AvpInKwwmo.png)
 ![TexView_9M4leBmXK7](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/TexView_9M4leBmXK7.png)
