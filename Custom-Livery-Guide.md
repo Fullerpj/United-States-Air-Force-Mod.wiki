@@ -7,6 +7,14 @@ https://store.steampowered.com/app/233800/Arma_3_Tools/
 
 You shouldn’t need to set up a P drive or anything fancy if you’re only doing texture work. You’ll only use two small utilities in the Arma 3 Tools, TexView 2 and Addon Builder.
 
+## 1b. Setup Directories
+In the root Templates folder, you have two folders, PBOs and @Modfolder. PBOs is fine where it is, but @Modfolder 
+
+### Template PBOs
+![copy pbo](https://i.imgur.com/AowH0UV.png)
+![copy pbo 2](https://i.imgur.com/bXlDgsL.png)
+
+
 ## 2. Editing the template
 Open the template in your editor of choice. If you're in Photoshop, you will see layers with different colors. Let’s look at the F-35A template as an example.
 
@@ -164,7 +172,7 @@ Hit Options. In the first text field `List of files to copy directly`, delete ev
 ### Source Directory
 Set Addon Source Directory to your copied PBO template. You can hit the ellipsis button on the right but I prefer to just copy and paste the path from explorer. You will know the path is valid when the border turns yellow.
 
-![source](https://i.imgur.com/cj3fKRR.png)
+![source](https://i.imgur.com/LG7TTr6.png)
 
 ### Destination Directory
 Set Destination Directory to your copied PBO template. You can hit the ellipsis button on the right but I prefer to just copy and paste the path from explorer.
