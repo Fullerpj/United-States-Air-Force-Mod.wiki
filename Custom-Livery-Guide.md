@@ -1,22 +1,47 @@
-This is an exhaustive guide on creating custom liveries using the USAF templates. This guide and template will take you through the entire process of creating a livery and customizing the patch template to get it into the game, which you can then upload to the steam workshop. It looks long but once setup, you can export and test liveries very quickly.
+This is an exhaustive guide on creating custom liveries using the USAF templates. It will take you through the entire process of creating a livery and customizing the template to get it into the game, which you can then upload to the steam workshop. It looks convoluted but once you're setup and understand the structure, you'll see it's pretty simple. We'll build a livery from the F-35A template as an example.
 
 ## 1. Setup Arma 3 Tools
-Before starting, you will want to install the Arma 3 Tools so that you can convert textures into PAA format and build the PBO. It can either be found in your steam library in the Tools section or on the steam workshop:
+Before starting, you will need to install the Arma 3 Tools so that you can convert textures into PAA format and build the PBO. It should already be in your steam library in the Tools section or if not, on the steam workshop:
 
 https://store.steampowered.com/app/233800/Arma_3_Tools/
 
 You shouldn’t need to set up a P drive or anything fancy if you’re only doing texture work. You’ll only use two small utilities in the Arma 3 Tools, TexView 2 and Addon Builder.
 
-## 1b. Setup Directories
-In the root Templates folder, you have two folders, PBOs and @Modfolder. PBOs is fine where it is, but @Modfolder 
+## 2. Setup Directories
+In the Templates download, you have two folders, `Template PBOs` and `Template @ModFolder`.
 
 ### Template PBOs
+Find the template PBO folder for the aircraft you'd like to work on (`Fighters\F35A_PBO_Template` for the F-35). This contains the config template you will customize.
+
+Create a copy of this folder and name it something unique and without spaces, such as YourName_F35A_Custom. This is your **PBO name** and will be used in various places later so keep it handy.
+
 ![copy pbo](https://i.imgur.com/AowH0UV.png)
 ![copy pbo 2](https://i.imgur.com/bXlDgsL.png)
 
+### Template @Modfolder
+When finished, mods are structured like this: `@[Modfolder]\addons\[PBOname].pbo`. When Arma sees this structure, it shows the mod in the launcher.
 
-## 2. Editing the template
-Open the template in your editor of choice. If you're in Photoshop, you will see layers with different colors. Let’s look at the F-35A template as an example.
+We'll set this up in the Arma 3 directory since it's easiest, but you could use any location you like.
+
+First, create a copy of `Template @Modfolder`. Rename it to something descriptive but without spaces (this can cause headaches for server admins). This will be the name that appears on the Steam Workshop when released, though you can change it anytime before publishing.
+
+![modfolder copy 1](https://i.imgur.com/Qxp1rCx.png)
+
+Now copy this folder into your primary Arma 3 game directory. This can be found by right clicking on the game in your Steam library > Manage > Browse Local Files.
+
+![arma 3 @folder](https://i.imgur.com/5jt3VFU.png)
+
+### Adding the watched folder to the Launcher
+Before the Arma launcher can load the mod, it has to know where the mod is. Oddly enough, the launcher seems to not watch the Arma 3 folder by default, so you may not have this set.
+
+Run the Arma 3 Launcher. Hit the `Options` button at the top right, and select `Launcher Options`. Switch to the `Mods Options` tab. Under `Watched Folders` hit `Add 'Arma 3' Folder`. You should then see your Arma 3 folder in the list:
+
+![arma 3 folder](https://i.imgur.com/j3i32ut.png)
+
+Your mod will not appear in the launcher until you build the PBO later, but you are now primed to do so.
+
+## 3. Editing the template
+Open the desired template in your editor of choice. The F-35A template is `Fighters\f35a_livery_co.psd`. If you're in Photoshop, you will see layers with different colors. 
 
 ![Layers](https://i.imgur.com/JfgW43B.png)
 
@@ -31,11 +56,11 @@ Open the template in your editor of choice. If you're in Photoshop, you will see
   * Mid Elements - Show/hide trim, nose paint, etc
   * Design Goes Here - Add and paint various layers of your paint scheme
 
-## 3. Exporting the Texture
+## 4. Exporting the Texture
 ### Export the image
-Save/export your image as a .tga file. You can use any filename you like, but it must end in “_co”, just like the template.
+Save/export your image as a .tga file. You can use any filename you like, but it must end in “_co”, just like the template. You will reference this filename later so keep it handy.
 
-If you are doing multiple liveries, replace “myLivery” with the name of this livery. You will reference this filename several times so keep it handy.
+If you're doing multiple liveries, replace “myLivery” with the name of this livery. 
 
 ![photoshop save](https://i.imgur.com/cMtdAPi.png)
 
@@ -44,40 +69,40 @@ Run the Arma 3 Tools. In the dialog, open TexView 2.
 
 ![Texview](https://i.imgur.com/hCZLJh4.png)
 
-Inside of Texview 2/Texture Viewer, open your .tga file. You can either use File > Open or just drag your image from explorer into the program.
+Inside of Texview 2/Texture Viewer, open your .tga file. You can either use File > Open or just drag your image from explorer into the Texview window.
 
 ### Save as PAA
-Hit File > Save As or Ctrl+Shift+S. Edit the filename, **replacing .tga with .paa.**
+Hit File > Save As or Ctrl+Shift+S.
+
+Edit the filename, **replacing .tga with .paa.**, and save.
 
 ![tga](https://i.imgur.com/SybiSML.png)
 
 ![paa](https://i.imgur.com/7ITOMzp.png)
 
-Hit Save, and it’s ready to be packed into a mod.
-
 If you have multiple liveries, rinse and repeat, changing myLivery to a unique name for that livery. It only has to be unique between the liveries in this mod.
 
-Next we'll build the mod to 
+Finally, copy your texture(s) into your PBO folder.
 
-## 4. Customizing the Config
-### Copy the Template
-* Go back to the root folder of the templates and find the template PBO folder for this aircraft. This contains the config template you will customize.
-* Create a copy of this folder and name it something unique and without spaces, such as YourName_F35A_Blue. This will be your PBO name and be used in the texture paths later.
-* Copy your texture file(s) into this folder.
-* Open config.cpp in a text editor like notepad or notepad++. (examples are from atom)
+![textures in folder](https://i.imgur.com/TM5RQ8i.png)
+
+## 5. Customizing the Config
+Still inside the PBO folder, open config.cpp in a text editor like notepad or notepad++. (examples are from atom)
 
 ### CfgPatches
-Customize the CfgPatches class. At the bare minimum, you must change the highlighted values.
+Customize the CfgPatches class. At the bare minimum, you will want to change the highlighted values.
 
 ![CfgPatches](https://i.imgur.com/4fLVaoc.png)
 
-* **Class** - This must be unique across all Arma mods that a player may use. A good starting point is [MyTag]_[ThisAircraft]_Liveries, which in my case would be Raynor_F35A_Liveries.
+* **Class** - This _must_ be unique across all Arma mods that a player may use. A good starting point is [MyTag]_[ThisAircraft]_Liveries, which in my case would be Raynor_F35A_Liveries.
 * **Name** - Pretty display name that will appear in the ingame addons menu, most people won’t see this.
 * **Author** - Your name, most people won’t see this.
 
+`requiredAddons[]` will be setup in the template beforehand, so don't change it.
+
 Again this is just the bare minimum. See the BI Wiki on further use of CfgPatches: https://community.bistudio.com/wiki/CfgPatches
 
-## CfgVehicles
+### CfgVehicles
 The CfgVehicles entry is long but actually quite simple. 
 
 ### Class
@@ -122,19 +147,21 @@ This is where the rubber meets the road. In Arma, models can have texture "slots
 ```
 Line by line breakdown:
 * `"\F35A_PBO_Template\f35a_myLivery_co.paa"` - The primary camo texture. This path is your PBO name + the path to the texture inside it. 
+
+The rest of these can be left alone, or you can customize your squadron. 
 * `"","","","",...` - These are texture slots used for other things like the screens in the cockpit. Do not remove these.
 * `"", //"front_logo", Squadron logo` - On the F-35, the logo on the front intake, usually the squadron logo.
 * `"", //"tail_art",` - Small banner above the base letters
 * `"usaf_main\data\tail\acc_ca.paa",` - Which command the aircraft is under, you can see included options for acc/aetc.
 * `LETTER(e),LETTER(g), // Base EG` - The base letters. Macros to our characters have been included to make things easier, but you could use your own if you want.
 * `NUMBER(5), NUMBER(8), "", LETTER(f), LETTER(s), // Squadron 58 FS` - To leave a slot blank, just use an empty string.
-* `FY(08), NUMBER(0), NUMBER(7), NUMBER(4), NUMBER(6)` - Make sure you use two digits on the FY
+* `FY(08), NUMBER(0), NUMBER(7), NUMBER(4), NUMBER(6)` - Aircraft serial. **Make sure you use two digits on the FY.** Note serial # is randomized at spawn by default.
 
 ### factions[]
 ```c++
 factions[] = {"USAF","BLU_F"};
 ```
-If you would like to limit your livery being available to only certain factions, you can add this line.
+If you would like to limit your livery being available to only certain factions (sides), you can add this line. Otherwise it isn't needed.
 You can find a list of factions here: https://community.bistudio.com/wiki/faction
 
 ### materials[]
@@ -150,15 +177,10 @@ You can find a list of factions here: https://community.bistudio.com/wiki/factio
 
 This section will list alternate materials, if any are available. Make sure to leave the default active even if you don't want to change it.
 This option also allows you to make your own, if you wanted a custom smdi or something.
-(Not yet finished)
 
-## Packing the PBO
-Before the Arma launcher can load the mod, it has to know where the mod is. Oddly enough, the launcher doesn't watch the Arma 3 folder by default, so you may not have this set.
+That's it! Your mod is ready to be packed.
 
-### Adding the watched folder
-Run the Arma 3 Launcher. Hit the `Options` button at the top right, and select `Launcher Options`. Switch to the `Mods Options` tab. Under `Watched Folders` hit `Add 'Arma 3' Folder`. You should then see your Arma 3 folder in the list:
-
-![arma 3 folder](https://i.imgur.com/j3i32ut.png)
+## 6. Packing the PBO
 
 ### Addon Builder File List
 Run Arma 3 Tools and select Addon Builder.
@@ -170,13 +192,51 @@ Hit Options. In the first text field `List of files to copy directly`, delete ev
 *.p3d;*.pac;*.paa;*.rtm;*.sqf;*.sqs;*.bikb;*.fsm;*.wss;*.ogg;*.wav;*.fxy;*.csv;*.html;*.lip;*.txt;*.wrp;*.bisurf;*.xml;*.rvmat;*.hpp;*.jpg;*.h
 ```
 ### Source Directory
-Set Addon Source Directory to your copied PBO template. You can hit the ellipsis button on the right but I prefer to just copy and paste the path from explorer. You will know the path is valid when the border turns yellow.
+Set Addon Source Directory to your copied PBO template. You can hit the ellipsis button on the right to browse, but I prefer to just copy and paste the path from the explorer top bar. You will know the path is valid when the border turns yellow.
 
-![source](https://i.imgur.com/LG7TTr6.png)
+![source](https://i.imgur.com/8Kcoa6d.png)
 
 ### Destination Directory
-Set Destination Directory to your copied PBO template. You can hit the ellipsis button on the right but I prefer to just copy and paste the path from explorer.
+The Destination Directory is the addons folder inside the @Modfolder you copied in step 1. 
 
-And you should now have your livery ingame!
+![destination](https://i.imgur.com/K3DYnNb.png)
+
+Start with these settings:
+
+![Settings](https://i.imgur.com/43XcIai.png)
+
+Hit `Pack`.
+
+If the build was successful, you should see it pop up in the launcher:
+
+![Mod installed](https://i.imgur.com/nf3JQfk.png)
+
+Load the mod and you should now see your livery in the vehicle garage!
 
 ![ingame](https://i.imgur.com/ZvgV21A.png)
+
+## 7. (Optional) Setup test mission 
+For fast iteration, you can tell the game to immediately load a test mission at launch. 
+
+* First, go into the editor and create a new mission on the Virtual Reality map. 
+* Place down the aircraft that you're making a livery for.
+* Right click on it > `Edit Vehicle Appearance`.
+* Select your livery and exit the garage.
+* Place the camera with a good view of the livery. 
+* Save the mission and exit the game.
+* Back in the launcher, select `Parameters` on the left.
+* Under `Basic`, check `Skip Logos at Startup`.
+* Under `Basic`, find the `Missile file (editor)` parameter.
+* Click the checkbox to enable it, and hit `...` to browse.
+* Find your mission folder. It will be in `Documents > Arma 3 - Other Profiles > [Your name] > missions`.
+* Double click `mission.sqm` within that folder.
+
+You will now be able to quickly preview your livery after building.
+
+## 8. Publish
+Your @folder is now ready to be published. BI has an extensive tutorial on doing so here: https://community.bistudio.com/wiki/Arma_3_Publisher
+
+## That's all folks
+Hopefully this guide has been clear and straightforward. If you have any feedback on it, please create an issue in this repo or let us know in discord.
+
+
