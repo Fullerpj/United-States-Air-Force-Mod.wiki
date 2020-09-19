@@ -15,8 +15,8 @@ Find the template PBO folder for the aircraft you'd like to work on (`Fighters\F
 
 Create a copy of this folder and name it something unique and without spaces, such as YourName_F35A_Custom. This is your **PBO name** and will be used in various places later so keep it handy.
 
-![copy pbo](https://i.imgur.com/AowH0UV.png)
-![copy pbo 2](https://i.imgur.com/bXlDgsL.png)
+![explorer_wknKJi6oHE](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/explorer_wknKJi6oHE.png)
+![explorer_1kW2fUIrMS](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/explorer_1kW2fUIrMS.png)
 
 ### Template @Modfolder
 When finished, mods are structured like this: `@[Modfolder]\addons\[PBOname].pbo`. When Arma sees this structure, it shows the mod in the launcher.
@@ -25,25 +25,26 @@ We'll set this up in the Arma 3 directory since it's easiest, but you could use 
 
 First, create a copy of `Template @Modfolder`. Rename it to something descriptive but without spaces (this can cause headaches for server admins). This will be the name that appears on the Steam Workshop when released, though you can change it anytime before publishing.
 
-![modfolder copy 1](https://i.imgur.com/Qxp1rCx.png)
+![explorer_rBtnaFHxOZ](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/explorer_rBtnaFHxOZ.png)
+![explorer_aQwqWNgFH4](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/explorer_aQwqWNgFH4.png)
 
 Now copy this folder into your primary Arma 3 game directory. This can be found by right clicking on the game in your Steam library > Manage > Browse Local Files.
 
-![arma 3 @folder](https://i.imgur.com/5jt3VFU.png)
+![explorer_j9GnEz4JNj](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/explorer_j9GnEz4JNj.png)
 
 ### Adding the watched folder to the Launcher
 Before the Arma launcher can load the mod, it has to know where the mod is. Oddly enough, the launcher seems to not watch the Arma 3 folder by default, so you may not have this set.
 
 Run the Arma 3 Launcher. Hit the `Options` button at the top right, and select `Launcher Options`. Switch to the `Mods Options` tab. Under `Watched Folders` hit `Add 'Arma 3' Folder`. You should then see your Arma 3 folder in the list:
 
-![arma 3 folder](https://i.imgur.com/j3i32ut.png)
+![arma3launcher_8JgD56D6UWs](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/arma3launcher_8JgD56D6UWs.png)
 
 Your mod will not appear in the launcher until you build the PBO later, but you are now primed to do so.
 
 ## 3. Editing the template
 Open the desired template in your editor of choice. The F-35A template is `Fighters\f35a_livery_co.psd`. If you're in Photoshop, you will see layers with different colors. 
 
-![Layers](https://i.imgur.com/JfgW43B.png)
+![Photoshop_9L6wn9bLIM](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/Photoshop_9L6wn9bLIM.png)
 
 * Colors
   * Red - Don’t modify these layers, they contain shading and detail necessary to the model.
@@ -62,12 +63,12 @@ Save/export your image as a .tga file. You can use any filename you like, but it
 
 If you're doing multiple liveries, replace “myLivery” with the name of this livery. 
 
-![photoshop save](https://i.imgur.com/cMtdAPi.png)
+![Photoshop_n0NRVNOC9K2](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/Photoshop_n0NRVNOC9K2.png)
 
 ### Open in Texture Viewer
 Run the Arma 3 Tools. In the dialog, open TexView 2.
 
-![Texview](https://i.imgur.com/hCZLJh4.png)
+![Arma3Tools_mFnCxJ5pvb](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/Arma3Tools_mFnCxJ5pvb.png)
 
 Inside of Texview 2/Texture Viewer, open your .tga file. You can either use File > Open or just drag your image from explorer into the Texview window.
 
@@ -76,15 +77,14 @@ Hit File > Save As or Ctrl+Shift+S.
 
 Edit the filename, **replacing .tga with .paa.**, and save.
 
-![tga](https://i.imgur.com/SybiSML.png)
-
-![paa](https://i.imgur.com/7ITOMzp.png)
+![TexView_AvpInKwwmo](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/TexView_AvpInKwwmo.png)
+![TexView_9M4leBmXK7](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/TexView_9M4leBmXK7.png)
 
 If you have multiple liveries, rinse and repeat, changing myLivery to a unique name for that livery. It only has to be unique between the liveries in this mod.
 
 Finally, copy your texture(s) into your PBO folder.
 
-![textures in folder](https://i.imgur.com/TM5RQ8i.png)
+![explorer_akxMxFm7ur](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/explorer_akxMxFm7ur.png)
 
 ## 5. Customizing the Config
 Still inside the PBO folder, open config.cpp in a text editor like notepad or notepad++. (examples are from atom)
@@ -92,7 +92,7 @@ Still inside the PBO folder, open config.cpp in a text editor like notepad or no
 ### CfgPatches
 Customize the CfgPatches class. At the bare minimum, you will want to change the highlighted values.
 
-![CfgPatches](https://i.imgur.com/4fLVaoc.png)
+![atom_rpEiiy22bl2](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/atom_rpEiiy22bl2.png)
 
 * **Class** - This _must_ be unique across all Arma mods that a player may use. A good starting point is [MyTag]_[ThisAircraft]_Liveries, which in my case would be Raynor_F35A_Liveries.
 * **Name** - Pretty display name that will appear in the ingame addons menu, most people won’t see this.
@@ -185,7 +185,7 @@ That's it! Your mod is ready to be packed.
 ### Addon Builder File List
 Run Arma 3 Tools and select Addon Builder.
 
-![addon builder](https://i.imgur.com/JvEi4nO.png)
+![oR3x3Xeace](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/oR3x3Xeace.png)
 
 Hit Options. In the first text field `List of files to copy directly`, delete everything and copy and paste this entire line and hit OK:
 ```
@@ -194,29 +194,29 @@ Hit Options. In the first text field `List of files to copy directly`, delete ev
 ### Source Directory
 Set Addon Source Directory to your copied PBO template. You can hit the ellipsis button on the right to browse, but I prefer to just copy and paste the path from the explorer top bar. You will know the path is valid when the border turns yellow.
 
-![source](https://i.imgur.com/8Kcoa6d.png)
+![AddonBuilder_Mzj8IN2YQ6](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/AddonBuilder_Mzj8IN2YQ6.png)
 
 ### Destination Directory
 The Destination Directory is the addons folder inside the @Modfolder you copied in step 1. 
 
-![destination](https://i.imgur.com/K3DYnNb.png)
+![AddonBuilder_JKjn8Djeiq](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/AddonBuilder_JKjn8Djeiq.png)
 
 Start with these settings:
 
-![Settings](https://i.imgur.com/43XcIai.png)
+![AddonBuilder_jkHnJxngi5](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/AddonBuilder_jkHnJxngi5.png)
 
 ### Send it!
 Hit `Pack`.
 
 If the build was successful, you should see it pop up in the launcher:
 
-![Mod installed](https://i.imgur.com/nf3JQfk.png)
+![arma3launcher_pqWkjIlgBw](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/arma3launcher_pqWkjIlgBw.png)
 
 Load the mod and you should now see your livery in the vehicle garage!
 
 If the build failed or you get a crash or error, check the error and triple check all your paths. It is very easy to make a mistake there.
 
-![ingame](https://i.imgur.com/ZvgV21A.png)
+![arma3_x64_UzwnL5Rs1i](https://raw.githubusercontent.com/Fullerpj/United-States-Air-Force-Mod/master/images/arma3_x64_UzwnL5Rs1i.png)
 
 ## 7. (Optional) Setup test mission 
 For fast iteration, you can tell the game to immediately load a test mission at launch. 
