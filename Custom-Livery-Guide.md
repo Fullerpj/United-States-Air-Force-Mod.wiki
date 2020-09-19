@@ -7,11 +7,6 @@ https://store.steampowered.com/app/233800/Arma_3_Tools/
 
 You shouldn’t need to set up a P drive or anything fancy if you’re only doing texture work. You’ll only use two small utilities in the Arma 3 Tools, TexView 2 and Addon Builder.
 
-Run Addon Builder and hit Options. In the field "List of files to copy directly", delete everything and copy and paste this in:
-```
-*.p3d;*.pac;*.paa;*.rtm;*.sqf;*.sqs;*.bikb;*.fsm;*.wss;*.ogg;*.wav;*.fxy;*.csv;*.html;*.lip;*.txt;*.wrp;*.bisurf;*.xml;*.rvmat;*.hpp;*.jpg;*.h
-```
-
 ## 2. Editing the template
 Open the template in your editor of choice. If you're in Photoshop, you will see layers with different colors. Let’s look at the F-35A template as an example.
 
@@ -127,9 +122,49 @@ Line by line breakdown:
 * `NUMBER(5), NUMBER(8), "", LETTER(f), LETTER(s), // Squadron 58 FS` - To leave a slot blank, just use an empty string.
 * `FY(08), NUMBER(0), NUMBER(7), NUMBER(4), NUMBER(6)` - Make sure you use two digits on the FY
 
+### factions[]
+```c++
+factions[] = {"USAF","BLU_F"};
+```
+If you would like to limit your livery being available to only certain factions, you can add this line.
+You can find a list of factions here: https://community.bistudio.com/wiki/faction
 
+### materials[]
+```c++
+                materials[] = {
+                    // Select only one!
+                    "usaf_f35a\data\f_35c_ext_1.rvmat" // Default
+                    //"usaf_f35a\data\f_35c_ext_1_matte.rvmat" // Lower gloss, with trim
+                    //"usaf_f35a\data\f_35c_ext_1_notrim.rvmat" // Normal gloss, no trim
+                    //"usaf_f35a\data\f_35c_ext_1_notrim_matte.rvmat" // Lower gloss, no trim
+                };
+```
 
+This section will list alternate materials, if any are available. Make sure to leave the default active even if you don't want to change it.
+This would allow you to make your own, if you wanted to make smdi or other changes.
 (Not yet finished)
+
+## Packing the PBO
+Before the Arma launcher can load the mod, it has to know where the mod is. Oddly enough, the launcher doesn't watch the Arma 3 folder by default, so you may not have this set.
+
+### Adding the watched folder
+Run the Arma 3 Launcher. Hit the `Options` button at the top right, and select `Launcher Options`. Switch to the `Mods Options` tab.
+
+Run Arma 3 Tools and select Addon Builder.
+
+![addon builder](https://i.imgur.com/JvEi4nO.png)
+
+Hit Options. In the field "List of files to copy directly", delete everything and copy and paste this in:
+```
+*.p3d;*.pac;*.paa;*.rtm;*.sqf;*.sqs;*.bikb;*.fsm;*.wss;*.ogg;*.wav;*.fxy;*.csv;*.html;*.lip;*.txt;*.wrp;*.bisurf;*.xml;*.rvmat;*.hpp;*.jpg;*.h
+```
+
+Set Addon Source Directory to your copied PBO template. You can hit the ellipsis button on the right but I prefer to just copy and paste the path from explorer.
+
+![source](https://i.imgur.com/cj3fKRR.png)
+
+
+Set Destination Directory to your copied PBO template. You can hit the ellipsis button on the right but I prefer to just copy and paste the path from explorer.
 
 And you should now have your livery ingame!
 
