@@ -54,6 +54,8 @@ Hit Save, and it’s ready to be packed into a mod.
 
 If you have multiple liveries, rinse and repeat, changing myLivery to a unique name for that livery. It only has to be unique between the liveries in this mod.
 
+Next we'll build the mod to 
+
 ## 4. Customizing the Config
 ### Copy the Template
 * Go back to the root folder of the templates and find the template PBO folder for this aircraft. This contains the config template you will customize.
@@ -89,6 +91,10 @@ The CfgVehicles entry is long but actually quite simple.
 ```
 
 ### textures[]
-This is where the rubber meets the road. In Arma, vehicles have "slots" for textures set in the model.cfg. textures[] is simply a list of what texture is placed in each slot when this livery is loaded. Convention dictates the first slot is the "camo" or main body texture. Some vehicles spread this across multiple textures.
+This is where the rubber meets the road. In Arma, vehicles can have parts of the model assigned to slots in the model.cfg. textures[] is simply a list of what texture is placed in each slot when this livery is loaded. Convention dictates the first slot is the "camo" or main body texture. Some vehicles spread this across multiple textures.
 
 (Not yet finished)
+
+And you should now have your livery ingame!
+
+![ingame](https://i.imgur.com/ZvgV21A.png)
