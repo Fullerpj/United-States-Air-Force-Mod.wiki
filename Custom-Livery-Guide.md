@@ -1,3 +1,6 @@
+## Index
+* [1. Setup Arma 3 Tools](https://github.com/Fullerpj/United-States-Air-Force-Mod/wiki/Custom-Livery-Guide/#1-setup-arma-3-tools)
+
 This is an exhaustive guide on creating custom liveries using the USAF templates. It will take you through the entire process of creating a livery and customizing the template to get it into the game, which you can then upload to the steam workshop. It looks convoluted but once you're setup and understand the structure, you'll see it's pretty simple. We'll build a livery from the F-35A template as an example.
 
 ## 1. Setup Arma 3 Tools
