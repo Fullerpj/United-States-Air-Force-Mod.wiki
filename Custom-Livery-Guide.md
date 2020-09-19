@@ -214,6 +214,8 @@ If the build was successful, you should see it pop up in the launcher:
 
 Load the mod and you should now see your livery in the vehicle garage!
 
+If the build failed or you get a crash or error, check the error and triple check all your paths. It is very easy to make a mistake there.
+
 ![ingame](https://i.imgur.com/ZvgV21A.png)
 
 ## 7. (Optional) Setup test mission 
