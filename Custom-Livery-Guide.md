@@ -91,7 +91,43 @@ The CfgVehicles entry is long but actually quite simple.
 ```
 
 ### textures[]
-This is where the rubber meets the road. In Arma, vehicles can have parts of the model assigned to slots in the model.cfg. textures[] is simply a list of what texture is placed in each slot when this livery is loaded. Convention dictates the first slot is the "camo" or main body texture. Some vehicles spread this across multiple textures.
+This is where the rubber meets the road. In Arma, models can have texture "slots". textures[] tells the game what texture is placed in each slot when this livery is loaded. Convention dictates the first slot is the "camo" or main body texture, but some vehicles have 2-3 fuselage textures to avoid one massive texture.
+
+```c++
+                textures[] = {
+                    "\F35A_PBO_Template\f35a_myLivery_co.paa", //Customize
+                    
+                    // Do not remove these!
+                    "","","","","","","","","","","","","","","",
+                    
+                    "", //"front_logo", Squadron logo
+                    "", //"tail_art", (Banner above base letters)
+                    
+                    //"tail_logo",
+                    // acc_ca, acc_dark_ca, aetc_ca, aetc_dark_ca
+                    "usaf_main\data\tail\acc_ca.paa",
+                    
+                    // Base EG
+                    LETTER(e),LETTER(g),
+                    
+                    // Squadron 58 FS
+                    NUMBER(5), NUMBER(8), "", LETTER(f), LETTER(s),
+                    
+                    // Serial 08-0746
+                    FY(08), NUMBER(0), NUMBER(7), NUMBER(4), NUMBER(6)
+                };
+```
+Line by line breakdown:
+* `"\F35A_PBO_Template\f35a_myLivery_co.paa"` - The primary camo texture. This path is your PBO name + the path to the texture inside it. 
+* `"","","","",...` - These are texture slots used for other things like the screens in the cockpit. Do not remove these.
+* `"", //"front_logo", Squadron logo` - On the F-35, the logo on the front intake, usually the squadron logo.
+* `"", //"tail_art",` - Small banner above the base letters
+* `"usaf_main\data\tail\acc_ca.paa",` - Which command the aircraft is under, you can see included options for acc/aetc.
+* `LETTER(e),LETTER(g), // Base EG` - The base letters. Macros to our characters have been included to make things easier, but you could use your own if you want.
+* `NUMBER(5), NUMBER(8), "", LETTER(f), LETTER(s), // Squadron 58 FS` - To leave a slot blank, just use an empty string.
+* `FY(08), NUMBER(0), NUMBER(7), NUMBER(4), NUMBER(6)` - Make sure you use two digits on the FY
+
+
 
 (Not yet finished)
 
