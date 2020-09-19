@@ -141,29 +141,32 @@ You can find a list of factions here: https://community.bistudio.com/wiki/factio
 ```
 
 This section will list alternate materials, if any are available. Make sure to leave the default active even if you don't want to change it.
-This would allow you to make your own, if you wanted to make smdi or other changes.
+This option also allows you to make your own, if you wanted a custom smdi or something.
 (Not yet finished)
 
 ## Packing the PBO
 Before the Arma launcher can load the mod, it has to know where the mod is. Oddly enough, the launcher doesn't watch the Arma 3 folder by default, so you may not have this set.
 
 ### Adding the watched folder
-Run the Arma 3 Launcher. Hit the `Options` button at the top right, and select `Launcher Options`. Switch to the `Mods Options` tab.
+Run the Arma 3 Launcher. Hit the `Options` button at the top right, and select `Launcher Options`. Switch to the `Mods Options` tab. Under `Watched Folders` hit `Add 'Arma 3' Folder`. You should then see your Arma 3 folder in the list:
 
+![arma 3 folder](https://i.imgur.com/j3i32ut.png)
+
+### Addon Builder File List
 Run Arma 3 Tools and select Addon Builder.
 
 ![addon builder](https://i.imgur.com/JvEi4nO.png)
 
-Hit Options. In the field "List of files to copy directly", delete everything and copy and paste this in:
+Hit Options. In the first text field `List of files to copy directly`, delete everything and copy and paste this entire line and hit OK:
 ```
 *.p3d;*.pac;*.paa;*.rtm;*.sqf;*.sqs;*.bikb;*.fsm;*.wss;*.ogg;*.wav;*.fxy;*.csv;*.html;*.lip;*.txt;*.wrp;*.bisurf;*.xml;*.rvmat;*.hpp;*.jpg;*.h
 ```
-
-Set Addon Source Directory to your copied PBO template. You can hit the ellipsis button on the right but I prefer to just copy and paste the path from explorer.
+### Source Directory
+Set Addon Source Directory to your copied PBO template. You can hit the ellipsis button on the right but I prefer to just copy and paste the path from explorer. You will know the path is valid when the border turns yellow.
 
 ![source](https://i.imgur.com/cj3fKRR.png)
 
-
+### Destination Directory
 Set Destination Directory to your copied PBO template. You can hit the ellipsis button on the right but I prefer to just copy and paste the path from explorer.
 
 And you should now have your livery ingame!
