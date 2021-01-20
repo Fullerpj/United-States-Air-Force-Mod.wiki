@@ -4,9 +4,11 @@ This script-generated list represents all weapons currently available in the USA
 
 If the weapon/magazine/ammo you're looking for is missing from this list (or you'd like to know for vanilla/another mod), get into the vehicle, select the weapon, and run the following command from the debug menu to get the weapon/magazine/ammo classnames.
 ```
-[currentWeapon vehicle player,
+[
+currentWeapon vehicle player,
 currentMagazine vehicle player,
-[configFile >> "cfgMagazines" >> currentMagazine vehicle player,"ammo"] call BIS_fnc_getCfgData]
+[configFile >> "cfgMagazines" >> currentMagazine vehicle player,"ammo"] call BIS_fnc_getCfgData
+]
 ```
 
 Since not all weapons can be mounted on all aircraft, some weapons may not be accessible until a future aircraft release.
