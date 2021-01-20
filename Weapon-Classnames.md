@@ -2,6 +2,8 @@
 
 This script-generated list represents all weapons currently available in the USAF mod missilebox.
 
+If for whatever reason the ammo you're looking for is missing from this list, get into a vehicle with the ammo loaded and run `magazinesAmmo vehicle player` from the debug menu to get your current ammo classnames.
+
 Since not all weapons can be mounted on all aircraft, some weapons may not be accessible until a future aircraft release.
 
 ### AARGM-ER
