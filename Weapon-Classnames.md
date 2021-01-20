@@ -2,7 +2,12 @@
 
 This script-generated list represents all weapons currently available in the USAF mod missilebox.
 
-If the ammo you're looking for is missing from this list (or you'd like to know for vanilla/another mod), get into a vehicle with the ammo loaded and run `magazinesAmmo vehicle player` from the debug menu to get all the classnames you currently have mounted. (see [magazinesAmmo](https://community.bistudio.com/wiki/magazinesAmmo))
+If the weapon/magazine/ammo you're looking for is missing from this list (or you'd like to know for vanilla/another mod), get into the vehicle, select the weapon, and run the following command from the debug menu to get the weapon/magazine/ammo classnames.
+```
+[currentWeapon vehicle player,
+currentMagazine vehicle player,
+[configFile >> "cfgMagazines" >> currentMagazine vehicle player,"ammo"] call BIS_fnc_getCfgData]
+```
 
 Since not all weapons can be mounted on all aircraft, some weapons may not be accessible until a future aircraft release.
 
