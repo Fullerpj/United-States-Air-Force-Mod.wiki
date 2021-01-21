@@ -11,7 +11,7 @@ currentMagazine vehicle player,
 ]
 ```
 
-Since not all weapons can be mounted on all aircraft, some weapons may not be accessible until a future aircraft release.
+Since not all weapons can be mounted on all aircraft, some weapons may not be accessible (without forced scripting) until a future aircraft release.
 
 ### AARGM-ER
 Weapon: `USAF_AARGMER_Launcher`  
