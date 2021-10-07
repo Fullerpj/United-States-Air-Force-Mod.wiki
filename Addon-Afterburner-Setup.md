@@ -48,7 +48,7 @@ The scripts in the mod read the values in this config to determine the functiona
 
 -  **force**
     -  (Scalar, unknown force unit)
-    -  PhysX force applied each tick. 
+    -  PhysX force applied each tick. See [addForce](https://community.bistudio.com/wiki/addForce).
 -  **maxSpeed**
     -   (Scalar, km/h)
     -   Theoretical max speed. Force will be interpolated from given force value to 0, from 70% to 100% of this value. So depending on aircraft weight and force, the actual top speed in level flight will be more like 85% of this value.
