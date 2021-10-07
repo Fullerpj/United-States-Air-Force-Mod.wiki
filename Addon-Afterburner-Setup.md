@@ -40,7 +40,8 @@ For each engine, assign your afterburner flame faces to a named selection, then 
     };
 ```
 
-## USAF_Afterburner
+## Behavior Setup
+#### CfgVehicles/USAF_Afterburner
 
 -  **force**
     -  (Scalar, some force unit)
@@ -64,7 +65,7 @@ For each engine, assign your afterburner flame faces to a named selection, then 
     -   (Array of arrays: {string, scalar, scalar})
     -   Specifies animations that must be within the specified range for the afterburner to engage. Designed for the case of the F-35B so the afterburner cannot be engaged while in vtol mode. The AB will remain armed if it was previously, but it will only engage when within these bounds. F-35B Example: `animReqs[] = { {"engine_3",0,0.2} };` Here, animation `engine_3` must be between 0 and 0.2 for the afterburner to function.
 
-## Example
+### Example
 The following is the afterburner config from the F-22, which has a model mass of 12000.
 
 ```cpp
