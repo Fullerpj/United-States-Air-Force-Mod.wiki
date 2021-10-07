@@ -40,7 +40,7 @@ For each engine, assign your afterburner flame faces to a named selection, then 
     };
 ```
 
-## USAF_Afterburner Config Setup
+## USAF_Afterburner Config
 Path: `CfgVehicles >> (your vehicle) >> USAF_Afterburner`
 
 #### Definition
