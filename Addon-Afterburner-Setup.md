@@ -41,10 +41,11 @@ For each engine, assign your afterburner flame faces to a named selection, then 
 ```
 
 ## Behavior Setup
-#### CfgVehicles/USAF_Afterburner
+#### CfgVehicles/USAF_Afterburner Definition
+The scripts in the mod read the values in this config to determine the functional behavior of the afterburner.  
 
 -  **force**
-    -  (Scalar, some force unit)
+    -  (Scalar, unknown force unit)
     -  PhysX force applied each tick. 
 -  **maxSpeed**
     -   (Scalar, km/h)
@@ -66,7 +67,7 @@ For each engine, assign your afterburner flame faces to a named selection, then 
     -   Specifies animations that must be within the specified range for the afterburner to engage. Designed for the case of the F-35B so the afterburner cannot be engaged while in vtol mode. The AB will remain armed if it was previously, but it will only engage when within these bounds. F-35B Example: `animReqs[] = { {"engine_3",0,0.2} };` Here, animation `engine_3` must be between 0 and 0.2 for the afterburner to function.
 
 ### Example
-The following is the afterburner config from the F-22, which has a model mass of 12000.
+The following is the afterburner   config from the F-22, which for reference has a model mass of 12000.
 
 ```cpp
 class cfgVehicles
