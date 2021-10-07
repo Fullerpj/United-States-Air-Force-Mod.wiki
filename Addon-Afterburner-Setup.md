@@ -43,7 +43,7 @@ For each engine, assign your afterburner flame faces to a named selection, then 
 ## USAF_Afterburner
 
 -  **force**
-    -  (Scalar, km/h)
+    -  (Scalar, some force unit)
     -  PhysX force applied each tick. 
 -  **maxSpeed**
     -   (Scalar, km/h)
