@@ -40,8 +40,8 @@ For each engine, assign your afterburner flame faces to a named selection, then 
     };
 ```
 
-## Behavior Setup
-#### USAF_Afterburner Definition
+## USAF_Afterburner Setup
+#### Definition
 The scripts in the mod read the values in this config to determine the functional behavior of the afterburner.  
 
 -  **force**
